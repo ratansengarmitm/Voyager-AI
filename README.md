@@ -1,5 +1,5 @@
 # Voyager-AI
-🧳 VoyagerAI From Destination Dreams to Confirmed Bookings  Leverage AI to plan, optimize, and book entire travel experiences through a conversational interface.
+🧳 VoyagerAI From Destination Dreams to Confirmed Bookings  Leverage AI to plan, optimize, and book entire travel experiences through a conversational interface
 ## 🚀 Overview
 Planning a trip often involves multiple steps, including searching for flights, comparing hotel options, managing travel schedules, and staying within budget. TripPilot AI simplifies this process by acting as an intelligent travel concierge capable of understanding user requirements and coordinating travel arrangements automatically.
 
