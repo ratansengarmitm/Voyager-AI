@@ -33,7 +33,7 @@ The agent provides a seamless conversational experience where users can describe
 - Intelligent travel recommendations
 - Personalized user experience
 
-### 💰 Budget Optimization
+### 💰 Budget Optimisation 
 - Affordable flight and hotel combinations
 - Cost comparison across providers
 - Travel plan recommendations within budget constraints
