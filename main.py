@@ -1,13 +1,9 @@
-
 import os
 from dotenv import load_dotenv
-
 from fastapi import FastAPI, HTTPException
 from pydantic import BaseModel
-
 from langchain_openrouter import ChatOpenRouter
 from langgraph.prebuilt import create_react_agent
-
 from flight_tool import search_flight
 from tavily_tool import search_hotel
 
